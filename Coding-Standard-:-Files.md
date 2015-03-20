@@ -19,6 +19,7 @@ These would be okay names or bad names, because they aren't descriptive of the w
 * `Rendering.cpp`
 * `Drawing.cpp`
 
+Here are the suffixes that we use:
 | File Type        | Suffix  |
 |:-----------------|:--------|
 | C++ Header File  | `.h`    |
