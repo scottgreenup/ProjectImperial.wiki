@@ -1,7 +1,7 @@
 #Coding Standard
 This is still a work in progress.
 
-* Files
+* [Files](https://github.com/scottgreenup/ProjectImperial/wiki/Coding-Standard---Files)
   * Naming
   * Layout
 * Classes
