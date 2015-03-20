@@ -11,21 +11,23 @@
 
 ## Layout
 The project hierarchy is given below for a quick overview, more detail is below it.
-`.`
-`├── bin`
-`|   ├── release`
-`|   ├── debug`
-`│   └── <binaries>`
-`├── lib`
-`│   └── <libraries>`
-`├── makefile`
-`├── README.md`
-`├── shaders`
-`|   ├── Vertex Shader File (.vert)`
-`│   └── Fragment Shader File (.frag)`
-`└── src`
-`    ├── C++ Source Files`
-`    ├── C++ Header Files`
-`    └── C++ Inline Files`
+```
+.
+├── bin
+|   ├── release
+|   ├── debug
+│   └── <binaries>
+├── lib
+│   └── <libraries>
+├── makefile
+├── README.md
+├── shaders
+|   ├── Vertex Shader File (.vert)
+│   └── Fragment Shader File (.frag)
+└── src
+    ├── C++ Source Files
+    ├── C++ Header Files
+    └── C++ Inline Files
+```
 
 
