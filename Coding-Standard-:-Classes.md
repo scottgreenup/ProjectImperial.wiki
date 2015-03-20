@@ -1,8 +1,8 @@
 # Classes
 ## Naming
-The class name should be `UpperCamelCase`.
-The member variables should be `m_lowerCamelCase`, public member variables drop the `m_`
-The member functions should be `UpperCamelCase`.
+* The class name should be `UpperCamelCase`.
+* The member variables should be `m_lowerCamelCase`, public member variables drop the `m_`
+* The member functions should be `UpperCamelCase`.
 
 ## Layout
 There are 2 files for code, possibly 3. The source file `.cpp`, the header file `.h`, and the inline files `.inl`.
@@ -21,11 +21,14 @@ Include guards are a must for all header files and are in the following format: 
 ## Private vs Protected vs Public
 The order is:
   1. `public:`
+    * Functions
+    * Frequented variables like vec3.x
   2. `protected:`
+    * Inherited private variables
   3. `private:`
-Public is for functions and for frequented member variables.
-Protected is for private inherited variables.
-Private is for member variables and for unimplemented functions.
+    * Member variables
+    * Hidden functions
+    * Unimplemented functions
 
 ## The Rule of Three
 The class should contain all three of the following, if it contains just one of the following:
